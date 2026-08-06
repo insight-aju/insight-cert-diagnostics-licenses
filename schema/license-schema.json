@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "INSIGHT CertDiagnostics Signed License",
+  "type": "object",
+  "required": ["payload", "signature"],
+  "properties": {
+    "payload": {
+      "type": "object",
+      "required": [
+        "license_id",
+        "product",
+        "customer_code",
+        "status",
+        "issued_at_utc",
+        "expires_at_utc",
+        "allowed_domain",
+        "offline_grace_days",
+        "minimum_version"
+      ],
+      "properties": {
+        "license_id": { "type": "string", "minLength": 1 },
+        "product": { "const": "insight-cert-diagnostics" },
+        "customer_code": { "type": "string", "minLength": 1 },
+        "status": {
+          "type": "string",
+          "enum": ["active", "suspended", "revoked"]
+        },
+        "issued_at_utc": { "type": "string", "format": "date-time" },
+        "expires_at_utc": { "type": "string", "format": "date-time" },
+        "allowed_domain": { "type": "string" },
+        "offline_grace_days": { "type": "integer", "minimum": 0, "maximum": 30 },
+        "minimum_version": { "type": "string", "minLength": 1 }
+      },
+      "additionalProperties": false
+    },
+    "signature": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false
+}
