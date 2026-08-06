@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "license_id": "INSIGHT-LIC-SA-0001",
+    "product": "insight-cert-diagnostics",
+    "customer_code": "SOBRAL-ALMEIDA",
+    "status": "active",
+    "issued_at_utc": "2026-08-06T00:31:00.5392543+00:00",
+    "expires_at_utc": "2026-09-05T00:31:00.5392543+00:00",
+    "allowed_domain": "",
+    "offline_grace_days": 3,
+    "minimum_version": "0.3.0"
+  },
+  "signature": "m5D\u002BxnmOI6qYJa2oWaLETqEnb\u002B9XtGhlsFHiD/bbKLsSz1TDhybjK1qXCdjrvzzV9FdN2FlDAaGCPKnivYFnpYzyRj5/Me9wkSLGic9QWE7oel9KjEtyT7Mv0TihW1Td0Zpeke8GNIA9k37NVJbfSx1PB5VzzhQuU7/IMT5YGXPD/CZBtmgIDiPN39EZgjj30gFBy43tfGqVwfLo8DzaO6Q/UL3yFyp\u002BK6Ezgkd9WPmNoW8k04fp3rKMaRnFzGS2X/I7Uw1tm9AYsDEA2fTtnRZo7m1MXHZf\u002BSaXI/KteE/KtYS8kP0wAZHpyOU4436fp95Le21VkBglolVjTFbCcG6\u002BTmr3POw7/Dj/h/b4O1EObkEuDpmjaKWOUHOgXiO5kZ\u002BsqZgBDPGQTKXQTmjfnq8SrT9XV50F3HRiS7nGHPuP9W/7KVGZcmDuNqgU0aVNROxml33S6ZNg0wNSdw9DhJpa5EdMIWvIH9ge/RaqAwDpshn4ahCqj8GcaAlwwp6M"
+}
