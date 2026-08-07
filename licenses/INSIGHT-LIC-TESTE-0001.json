@@ -1,0 +1,14 @@
+{
+  "payload": {
+    "license_id": "INSIGHT-LIC-TESTE-0001",
+    "product": "insight-cert-diagnostics",
+    "customer_code": "TESTE",
+    "status": "active",
+    "issued_at_utc": "2026-08-07T11:57:23.2021117+00:00",
+    "expires_at_utc": "2026-09-06T11:57:23.2021117+00:00",
+    "allowed_domain": "",
+    "offline_grace_days": 3,
+    "minimum_version": "0.3.0"
+  },
+  "signature": "qK79DBUW1LCjL1u1H9vgkY5OUXIaeq86rBRsgko40QZK/Wmk6xmQI6gt\u002B\u002BXg5GDUnwYLA02kALG7W1c06Rgy1jxKlR0HIsUT9iz0Q/jy0XE3R7k/zieOglvEiPi9gYQ7OZ\u002BA06MqV2usx4NwPJ3W3v4RHqsIrv71KxguNtUDdXd/FXIQRe5tFBy1AI5Zob84HVwlOh/DXVnrdpMHgPBCD2t2RqKZy2XToAKFSnG3uiPcRph7vFW1HdspkBzWqyotUbRps6OSZWx9W0QUGzYbu\u002B0N9o0MYi3NWMSdJqlvNY37dhrShG0rGfD/6feFWS09M86OFDi9bdUjpAPjZXubkYggsgkv5knCPHnxgQS2n5jVIJ\u002BZsGR/uqvqeNe6aIldQyuRNqIqvjnawvkFeEMNaVnY1YzfcVKO1\u002BOgn4rQfDgc4j/BYhUSnRqMSBgKfmLYW4\u002BjaS2bb7W48gZTVIFaGQ0P1pFQdmMbvyehoCu\u002Bd9QyWR/UN57Fo0zPmZSbpWs1"
+}
