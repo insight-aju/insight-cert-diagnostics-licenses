@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/insight-aju/insight-cert-diagnostics-licenses/schema/update-manifest-schema.json",
+  "title": "INSIGHT CertDiagnostics Signed Update Manifest",
+  "type": "object",
+  "required": ["payload", "signature"],
+  "properties": {
+    "payload": {
+      "type": "object",
+      "required": [
+        "product",
+        "version",
+        "asset_name",
+        "sha256",
+        "mandatory",
+        "minimum_supported_version",
+        "published_at_utc"
+      ],
+      "properties": {
+        "product": { "const": "insight-cert-diagnostics" },
+        "version": { "type": "string" },
+        "asset_name": { "type": "string" },
+        "sha256": { "type": "string", "pattern": "^[A-Fa-f0-9]{64}$" },
+        "mandatory": { "type": "boolean" },
+        "minimum_supported_version": { "type": "string" },
+        "published_at_utc": { "type": "string", "format": "date-time" }
+      },
+      "additionalProperties": false
+    },
+    "signature": { "type": "string", "minLength": 1 }
+  },
+  "additionalProperties": false
+}
